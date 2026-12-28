@@ -2,7 +2,7 @@
 # that produces a binary for the build host, which breaks multi-arch images.
 
 # Stage 1: chef base (install cargo-chef once)
-FROM rust:1.100 AS chef
+FROM rust:1.101 AS chef
 WORKDIR /app
 RUN cargo install cargo-chef --locked
 
