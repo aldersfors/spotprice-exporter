@@ -17,7 +17,7 @@ permissions:
   contents: read
 
 jobs:
-  # The pinned toolchain comes from rust-toolchain.toml (1.100), not @stable.
+  # The pinned toolchain comes from rust-toolchain.toml (1.101), not @stable.
   check:
     name: Cargo check
     runs-on: ubuntu-latest

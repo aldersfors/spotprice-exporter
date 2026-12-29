@@ -11,7 +11,7 @@ make all          # check, test, clippy, fmt-check
 make docker-build # local container image
 ```
 
-Toolchain: Rust 1.100, pinned in `rust-toolchain.toml`.
+Toolchain: Rust 1.101, pinned in `rust-toolchain.toml`.
 
 ## Licence
 
