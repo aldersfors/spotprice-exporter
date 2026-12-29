@@ -15,8 +15,9 @@
           "path": "Cargo.toml"
         },
         {
-          "type": "generic",
-          "path": "Cargo.lock"
+          "type": "toml",
+          "path": "Cargo.lock",
+          "jsonpath": "$.package[?(@.name.value=='spotprice-exporter')].version"
         },
         {
           "type": "generic",
