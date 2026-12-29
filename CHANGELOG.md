@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.2.1 (2026-12-29)
+
+## What's Changed
+* chore(deps): update rust crate jiff to v1.0.2 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/30
+* fix(deps): Update crates that cargo-deny rejects by @jalet in https://github.com/aldersfors/spotprice-exporter/pull/42
+* fix(release): Update Cargo.lock without a marker by @jalet in https://github.com/aldersfors/spotprice-exporter/pull/43
+* chore(deps): update sigstore/cosign-installer action to v4.1.4 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/33
+* chore(deps): update actions/create-github-app-token action to v3.5.0 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/38
+* chore(deps): update googleapis/release-please-action action to v5.0.4 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/35
+* chore(deps): update rust crate thiserror to v2.0.27 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/40
+* chore(deps): update rust crate jiff to v1.1.1 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/32
+* chore(deps): update rust crate clap to v4.6.10 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/34
+* chore(deps): update tokio-tracing monorepo by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/37
+* chore(deps): update rust crate tokio to v1.55.1 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/36
+* fix(deps): update rust crate quick-xml to 0.43.0 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/39
+* chore(deps): update rust to 1.101 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/41
+
+
+**Full Changelog**: https://github.com/aldersfors/spotprice-exporter/compare/v0.2.0...v0.2.1
+
 ## 0.2.0 (2026-11-21)
 
 ## What's Changed
