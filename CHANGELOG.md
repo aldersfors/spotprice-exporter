@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.2.2 (2027-01-02)
+
+## What's Changed
+* chore(deps): update rust crate reqwest to v0.13.6 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/44
+* chore(deps): update rust crate thiserror to v2.0.28 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/46
+* chore(deps): update rust crate thiserror to v2.0.29 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/47
+* chore(deps): update rust crate jiff to v1.2.0 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/48
+* chore(deps): update rust crate thiserror to v2.0.30 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/49
+* chore(deps): update rust crate thiserror to v2.0.31 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/50
+* chore(deps): update rust crate thiserror to v2.0.32 by @jalet-renovate-operator[bot] in https://github.com/aldersfors/spotprice-exporter/pull/51
+
+
+**Full Changelog**: https://github.com/aldersfors/spotprice-exporter/compare/v0.2.1...v0.2.2
+
 ## 0.2.1 (2026-12-29)
 
 ## What's Changed
